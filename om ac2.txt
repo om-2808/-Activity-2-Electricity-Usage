@@ -1,0 +1,19 @@
+#include <stdio.h>
+void main() {
+    float usage;
+    printf("Enter electricity usage in kW: ");
+    scanf("%f", &usage);
+
+    if (usage <= 1) {
+        printf("Usage: Low\n");
+        printf("Tip: Your consumption is very low. You are saving energy efficiently.\n");
+    } 
+    else if (usage <= 5) {
+        printf("Usage: Moderate\n");
+        printf("Advice: Your consumption is moderate. Use Energy efficient equipments to maintain Moderate Usage. \n");
+    } 
+    else {
+        printf("Usage: High\n");
+        printf("Warning: Your consumption is high. Try to reduce usage to save electricity and cost.\n");
+        }
+}
